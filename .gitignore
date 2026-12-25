@@ -1,0 +1,8 @@
+node_modules/
+dist/
+dist-electron/
+.runtime/
+*.log
+.vite/
+/start-local.exe
+/LOCAL_CHANGELOG.md

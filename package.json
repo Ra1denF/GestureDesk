@@ -1,0 +1,37 @@
+{
+  "name": "gesturedesk",
+  "private": true,
+  "version": "0.2.0-alpha.17",
+  "description": "GestureDesk - a local AI gesture control desk with bilingual UI",
+  "type": "module",
+  "main": "dist-electron/main.js",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "typecheck": "tsc --noEmit",
+    "test": "node tests/gestureStabilizer.test.ts && node tests/thumbClick.test.ts && node tests/pointerFilter.test.ts && node tests/wheelAccumulator.test.ts && node tests/pointerMode.test.ts && node tests/displayScaling.test.ts",
+    "postinstall": "node node_modules/electron/install.js",
+    "start": "electron ."
+  },
+  "engines": {
+    "node": ">=22.12.0"
+  },
+  "dependencies": {
+    "@hurdlegroup/robotjs": "^0.12.3",
+    "@mediapipe/tasks-vision": "0.10.12",
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "react-webcam": "7.2.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.11.24",
+    "@types/react": "^18.2.64",
+    "@types/react-dom": "^18.2.21",
+    "@vitejs/plugin-react": "^6.4.0",
+    "electron": "^45.8.2",
+    "typescript": "^5.4.2",
+    "vite": "^8.4.6",
+    "vite-plugin-electron": "^1.2.0",
+    "vite-plugin-electron-renderer": "^1.0.0"
+  }
+}
