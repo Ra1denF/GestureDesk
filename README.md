@@ -27,6 +27,7 @@ npm run build
 
 - [使用指南](docs/USAGE.md)：手势表、安装启动、权限、隐私、故障排查与已知限制
 - [开发与架构](docs/DEVELOPMENT.md)：目录结构、输入流水线、安全实现与测试
+- [演示录屏](docs/MEDIA.md)：回中、左右键单击、左键长按、Clutch 指针冻结与滚轮
 - [安全策略](SECURITY.md)：漏洞报告、日志隐私与高权限说明
 - [变更日志](CHANGELOG.md) · [Roadmap](TODO.md)
 
